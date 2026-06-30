@@ -8,70 +8,92 @@
 </head>
 <body>
         <header>
+
         <nav class="navbar">
+
             <h1 class="logo">My Store</h1>
             <ul class="nav-links">
+
                 <li><a href="index.html">Live Store</a></li>
-                <li><a href="admin.html">Store Manager</a></li>
+                <li><a href="admin.html" class="active">Store Manager</a></li>
+
             </ul>
+
         </nav>
+
     </header>
+
     <main class="admin-container">
 
         <section class="form-section">
+
             <h2>Add New Product</h2>
-            <form id="addProduct">
+
+            <form id="add-product">
+
                 <div class="form-group">
-                    <label for="productName">Add Name</label>
-                    <input type="text" id="productName" placeholder="Enter Name Of Product">
+                    <label for="product-name">Product Name</label>
+                    <input type="text" id="product-name" placeholder="Enter Name Of Product..." required>
                 </div>
 
                 <div class="form-group">
-                    <label for="productCategory">Add Category</label>
-                    <select id="productCategory">
+                    <label for="product-category">Category</label>
+                    <select id="product-category" required>
                     <option value="sneakers">Sneakers</option>
                     <option value="smartwatches">SmartWatches</option>
-                    <option value="headphones">HeadPhones</option>
+                    <option value="headphones">Headphones</option>
                     </select>
                 </div>
 
                 <div class="form-group">
-                    <label for="productPrice">Add Price</label>
-                    <input type="number" id="productPrice" placeholder="ex:199" required min="1">
+                    <label for="product-price">Price</label>
+                    <input type="number" id="product-price" placeholder="ex:199" required min="1">
                 </div>
 
                 <div class="form-group">
-                    <label for="productImage">Add Image</label>
-                    <input type="url" id="productImage" placeholder="ex:https://example.com" required>
+                    <label for="product-image">Image URL</label>
+                    <input type="url" id="product-image" placeholder="https://example.com/image.jpg" required>
                 </div>
                 <div class="form-group">
-                <input type="submit" value="Add Product" class="btn" required>
+                <input type="submit" value="Add Product" class="btn">
                 </div>
+
             </form>
+
         </section>
 
         <section class="table-section">
+
             <h2>Current Products</h2>
 
             <table class="products-table" >
 
                 <thead>
+
                     <tr>
+
                         <th>ID</th>
                         <th>Name</th>
                         <th>Category</th>
                         <th>Price</th>
                         <th>Image</th>
                         <th>Actions</th>
+
                     </tr>
+
                 </thead>
 
-                <tbody>
+                <tbody id="tbody-products">
 
                 </tbody>
+
             </table>
+
         </section>
+
     </main>
+
     <script src="./assets/js/admin.js"></script>
+
 </body>
 </html>

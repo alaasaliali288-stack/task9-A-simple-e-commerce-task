@@ -1,8 +1,8 @@
 
-const productsContainer = document.querySelector("#products-container")
 const searchInput = document.querySelector("#search-input")
 const categoryFilter = document.querySelector("#category-filter")
 const sortSelect = document.querySelector("#sort-select")
+const productsContainer = document.querySelector("#products-container")
 
 function getProductsFromStorage() {
     const storedProducts = localStorage.getItem("arr1")
@@ -60,7 +60,7 @@ function filterAndSortProducts() {
 
     if (sortValue === "low-to-high") {
         filtered.sort((a, b) => Number(a.price) - Number(b.price))
-    } else if (sortValue === "hight-to-low") {
+    } else if (sortValue === "high-to-low") {
         filtered.sort((a, b) => Number(b.price) - Number(a.price))
     }
 
@@ -73,4 +73,3 @@ categoryFilter.addEventListener("change", filterAndSortProducts)
 sortSelect.addEventListener("change", filterAndSortProducts)
 
 renderProducts(allProducts);
-
